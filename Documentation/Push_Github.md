@@ -198,3 +198,17 @@ git push -u origin main
 git remote add origin https://github.com/Sanjana-Jinaral/Django.git
 git branch -M main
 git push -u origin main
+
+
+
+# Check the remote was added
+git remote -v
+
+# Add your files
+git add Day_02_Django_Project_Structure.md
+
+# Commit your changes
+git commit -m "Add Day 02 Django project structure notes"
+
+# Push to GitHub
+git push -u origin main

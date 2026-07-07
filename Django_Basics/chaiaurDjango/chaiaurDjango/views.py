@@ -7,9 +7,11 @@ def home(request):
     return render(request, 'website/index.html')
 
 def about(request):
-    return HttpResponse("This is the about page.")
+    # return HttpResponse("This is the about page.")
+    return render(request, 'website/about.html')
 
 def contact(request):
+    # return render(request, 'website/contact.html')
     return HttpResponse("This is the contact page.")
 
 # Now i want to render a template.(Render means to display a template file in the browser)

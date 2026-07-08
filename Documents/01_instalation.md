@@ -1,3 +1,6 @@
+***https://docs.djangoproject.com/en/6.0/***
+
+
 # Django makes it easier to build better web apps more quickly and with less code.
 # Ridiculously fast
 # Reassuringly secure
@@ -34,7 +37,7 @@
 # uv venv (Create a virtual env at .venv)
 # .\venv\Scripts\activate
 # decativate (terminate)
-# uv pip install django
+# uv pip install Django
 
 
 

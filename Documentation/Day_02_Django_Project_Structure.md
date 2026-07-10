@@ -44,7 +44,7 @@ A **Django Project** is the complete web application that contains one or more D
 Amazon Website
 
 Project
-
+   ↓
 - User App
 - Product App
 - Payment App
@@ -57,14 +57,15 @@ Project
 ## Definition
 
 `manage.py` is a command-line utility that helps developers interact with a Django project.
+(Think of it as the remote control for your project. Instead of clicking buttons, you type commands. All are executed using manage.py)
 
 ## Uses
 
-- Run the development server
-- Create apps
-- Apply migrations
-- Create superuser
-- Execute management commands
+- Run the development server(**python manage.py runserver**)
+- Create apps (**python manage.py startapp blog**)
+- Apply migrations (**python manage.py migrate**)
+- Create superuser/Admin (**python manage.py createsuperuser**)
+- Execute management commands (**python manage.py runserver**)
 
 ## Common Commands
 
@@ -104,9 +105,9 @@ python manage.py createsuperuser
 
 ## Definition
 
-`settings.py` is the main configuration file of a Django project.
+`settings.py` is the main configuration file of a Django project. (Brain of the project)
 
-## Stores
+## Stores/Examples
 
 - Installed Apps
 - Database Configuration
@@ -116,6 +117,11 @@ python manage.py createsuperuser
 - Language
 - Time Zone
 - Security Settings
+
+Without this file Django won't know
+- which database to use
+- which apps are installed
+- where templates are stored
 
 ---
 
@@ -128,6 +134,7 @@ python manage.py createsuperuser
 Example
 
 ```
+If user visits this URL   →  Call this View
 /           → Home View
 /about      → About View
 /contact    → Contact View
@@ -151,7 +158,7 @@ Usually, beginners do not modify this file.
 
 Used for deploying Django applications using **WSGI-compatible servers**.
 
-Used mainly in production environments.
+Used mainly in production(WSGI Server), Development(runserver) environments.
 
 ---
 

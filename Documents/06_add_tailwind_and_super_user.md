@@ -45,3 +45,30 @@ run the server to check the work complated
 
 python manage.py runserver 
 
+we can add tailwind in layout but y not index 
+add class 
+<h1 class="bg-orange-500 text-3xl">Hello World! | Home Page</h1>
+
+to start continuesly tailwind continuesly building css
+python manage.py tailwind start for product replace start with build (we get producion grade)
+
+
+Go to Settings add a path
+NPM_BIN_PATH=''--> u have search npm 
+for that open command prompt --> where npm
+E:\New Folder\npm.cmd
+
+NPM_BIN_PATH = r"E:\New Folder\npm.cmd" r" are because of problems in /
+
+pip install django-browser-reload
+
+then add INSTALLED_APPS=[...,
+'django_browser_reload']
+TO RELOAD AUTOMATICALLY
+
+MIDDLEWARE=[.....,
+"django_browser_reload.middleware.BrowserReloadMiddleware",
+]
+
+Go to main_project-->urls.py
+path("__reload__/", include("django_browser_reload.urls")), --> show be at last because it sends gzip which is heay path

@@ -1,5 +1,6 @@
 from django.shortcuts import render
 from django.http import HttpResponse
+from django.shortcuts import render
 
 # Create your views here.
 def home(request):
@@ -13,3 +14,18 @@ def contact(request):
 
 def services(request):
     return HttpResponse("These are our services")
+
+def student(request, id):
+    return HttpResponse(f"Student ID: {id}")
+
+
+def home(request):
+    # context = {
+    #     "name": "Sanjana",
+    #     "age": 22,
+    #     "city": "Bengaluru"
+    # }
+    context = {
+    "students": ["Rahul", "Sanjana", "Amit"]
+    }
+    return render(request, "students/home.html", context)

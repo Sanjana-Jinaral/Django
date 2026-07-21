@@ -113,4 +113,23 @@ Output
 Name : Sanjana
 Age : 22
 
+Test these URLs
+
+Open these one by one:
+
+http://127.0.0.1:8000/
+➡️ Hello Bro! Welcome to Django Bootcamp 🚀
+
+http://127.0.0.1:8000/about/
+➡️ This is the About Page
+
+http://127.0.0.1:8000/contact/
+➡️ Contact Us
+
+http://127.0.0.1:8000/services/
+➡️ These are our services
+
+http://127.0.0.1:8000/student/10/
+➡️ Student ID: 10
+
 

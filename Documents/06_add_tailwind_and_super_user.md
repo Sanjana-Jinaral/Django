@@ -72,3 +72,22 @@ MIDDLEWARE=[.....,
 
 Go to main_project-->urls.py
 path("__reload__/", include("django_browser_reload.urls")), --> show be at last because it sends gzip which is heay path
+
+admin templates of tailwind is easy to implement --->just inject with some setting change(admin revam) 
+highly costavantable, talk directly to model
+
+
+
+### CORE ERROR: 18 unapplied migration(s) 
+we cannot directly talk mysql or database instade django ORM communicate 2 main commands
+
+python manage.py migrate
+
+url\admin
+
+To create superuser
+python manage.py createsuperuser
+Username (leave blank to use 'victus'):  
+Email address: 
+Password: sanjana@123
+Password (again):sanjana@123

@@ -41,3 +41,12 @@ class Store(models.Model):
      def __str__(self):
         return self.name
 
+# One to One
+class FoodCertificate(models.Model):
+     food = models.OneToOneField(Food, on_delete=models.CASCADE, related_name="certificate")
+     issue_date = models.DateTimeField()
+     certificate_number = models.CharField(max_length=100)
+     certificate_image = models.ImageField(upload_to='certificates/')
+
+     def __str__(self):
+        return f"Certificate for {self.food.name}"
